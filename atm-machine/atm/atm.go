@@ -72,6 +72,7 @@ func (a *ATM) InsertPin() error {
 func (a *ATM) DispenserAmount() error {
 	a.mu.Lock()
 	if err := a.currentState.DispenserAmount(); err != nil {
+		a.mu.Unlock()
 		return err
 	}
 

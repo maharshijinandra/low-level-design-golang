@@ -4,3 +4,8 @@
 # Ignore IDE project settings (JetBrains, etc.)
 .idea
 
+# Ignore Visual Studio Code settings
+.vscode
+
+# Ignore vim swap files
+.vimrc
